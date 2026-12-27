@@ -1,0 +1,18 @@
+"cause","cause_name","male_short","male_dev_thousandths","female_short","female_dev_thousandths","total_short","total_dev_thousandths"
+"S001","Infectious",0.2378,-0.2,0.1009,-0.1,0.1682,-0.2
+"S002","Neoplasms",1.5649,-2,0.9707,-0.1,1.2784,-0.8
+"S003","Blood",0.0202,-0.1,0.0177,-0.1,0.0195,-0.1
+"S004","Endocrine",0.1946,0,0.1431,0,0.1733,0
+"S005","Mental",0.0847,0,0.0696,0,0.0762,0
+"S006","Nervous system",0.1826,-0.4,0.1523,-0.2,0.167,-0.3
+"S007","Heart",1.6958,0.3,0.7155,-0.4,1.1955,-0.4
+"S008","Cerebrovascular",0.2549,0.3,0.1728,-0.1,0.2207,0
+"S009","Other circulatory",0.0911,0.1,0.0386,0,0.0643,0
+"S010","Acute respiratory",0.1112,-0.1,0.0699,-0.2,0.0893,-0.1
+"S011","Other respiratory",0.3714,0.2,0.2375,0,0.2992,0.1
+"S012","Digestive",0.2269,0.1,0.1245,0,0.1771,0
+"S013","Skin/musculoskeletal",0.0254,0,0.0307,0,0.0299,0
+"S014","Genitourinary",0.0983,0.1,0.0714,0,0.0848,0
+"S015","Perinatal",0.556,0.6,0.4687,0.8,0.5175,0.7
+"S016","External",0.8219,1.1,0.2878,0.5,0.5541,1
+"TOTAL","Change in life expectancy",6.5378,0,3.6718,0,5.1149,0

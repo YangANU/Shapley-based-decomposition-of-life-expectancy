@@ -1,0 +1,19 @@
+"country","country_name","max_abs_deviation_fullwindow","max_abs_deviation_2001_2013"
+"EST","Estonia",0.1702,0.0477
+"POL","Poland",0.1395,2e-04
+"LTU","Lithuania",0.1301,0.0014
+"LVA","Latvia",0.0563,0.0041
+"MDA","Moldova",0.0328,0.0022
+"ROU","Romania",0.0256,0.0103
+"RUS","Russia",0.0161,8e-04
+"FRATNP","France",0.0083,7e-04
+"UKR","Ukraine",0.0065,0.0013
+"ESP","Spain",0.0058,0.0027
+"JPN","Japan",0.0038,2e-04
+"CZE","Czech Republic",0.0023,2e-04
+"USA","United States",0.0017,1e-04
+"NOR","Norway",0.0016,5e-04
+"DEUTNP","Germany",0.0014,6e-04
+"SWE","Sweden",9e-04,2e-04
+"GBRTENW","England & Wales",7e-04,5e-04
+"CAN","Canada",5e-04,3e-04

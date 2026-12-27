@@ -1,0 +1,109 @@
+"window","country","country_name","delta_e0","rank","cause","cause_name","shapley_yrs"
+"fullwindow","EST","Estonia",13.76,1,"S016","External",2.7
+"fullwindow","EST","Estonia",13.76,2,"S007","Heart",2.66
+"fullwindow","EST","Estonia",13.76,3,"S015","Perinatal",2.6
+"fullwindow","POL","Poland",11.66,1,"S015","Perinatal",3.44
+"fullwindow","POL","Poland",11.66,2,"S007","Heart",1.68
+"fullwindow","POL","Poland",11.66,3,"S002","Neoplasms",1.32
+"fullwindow","JPN","Japan",8.38,1,"S002","Neoplasms",2.4
+"fullwindow","JPN","Japan",8.38,2,"S007","Heart",1.29
+"fullwindow","JPN","Japan",8.38,3,"S008","Cerebrovascular",1.24
+"fullwindow","FRATNP","France",8.2,1,"S002","Neoplasms",2.57
+"fullwindow","FRATNP","France",8.2,2,"S007","Heart",1.31
+"fullwindow","FRATNP","France",8.2,3,"S016","External",1.23
+"fullwindow","ESP","Spain",7.58,1,"S002","Neoplasms",2.02
+"fullwindow","ESP","Spain",7.58,2,"S007","Heart",1.28
+"fullwindow","ESP","Spain",7.58,3,"S016","External",0.68
+"fullwindow","ROU","Romania",7.4,1,"S007","Heart",1.66
+"fullwindow","ROU","Romania",7.4,2,"S015","Perinatal",1.08
+"fullwindow","ROU","Romania",7.4,3,"S008","Cerebrovascular",0.91
+"fullwindow","LTU","Lithuania",7.2,1,"S015","Perinatal",2.18
+"fullwindow","LTU","Lithuania",7.2,2,"S016","External",1.45
+"fullwindow","LTU","Lithuania",7.2,3,"S010","Acute respiratory",0.81
+"fullwindow","LVA","Latvia",6.86,1,"S015","Perinatal",1.79
+"fullwindow","LVA","Latvia",6.86,2,"S016","External",1.25
+"fullwindow","LVA","Latvia",6.86,3,"S007","Heart",1.19
+"fullwindow","USA","United States",4.73,1,"S002","Neoplasms",1.14
+"fullwindow","USA","United States",4.73,2,"S007","Heart",1.1
+"fullwindow","USA","United States",4.73,3,"S015","Perinatal",0.51
+"fullwindow","NOR","Norway",4.18,1,"S002","Neoplasms",1.37
+"fullwindow","NOR","Norway",4.18,2,"S007","Heart",0.83
+"fullwindow","NOR","Norway",4.18,3,"S016","External",0.48
+"fullwindow","CZE","Czech Republic",4.14,1,"S002","Neoplasms",1.09
+"fullwindow","CZE","Czech Republic",4.14,2,"S007","Heart",0.93
+"fullwindow","CZE","Czech Republic",4.14,3,"S016","External",0.61
+"fullwindow","SWE","Sweden",3.98,1,"S002","Neoplasms",1.27
+"fullwindow","SWE","Sweden",3.98,2,"S007","Heart",0.89
+"fullwindow","SWE","Sweden",3.98,3,"S016","External",0.35
+"fullwindow","MDA","Moldova",3.8,1,"S015","Perinatal",1.71
+"fullwindow","MDA","Moldova",3.8,2,"S010","Acute respiratory",1.21
+"fullwindow","MDA","Moldova",3.8,3,"S016","External",0.56
+"fullwindow","DEUTNP","Germany",3.49,1,"S002","Neoplasms",1.02
+"fullwindow","DEUTNP","Germany",3.49,2,"S007","Heart",0.87
+"fullwindow","DEUTNP","Germany",3.49,3,"S016","External",0.38
+"fullwindow","GBRTENW","England & Wales",2.83,1,"S002","Neoplasms",0.87
+"fullwindow","GBRTENW","England & Wales",2.83,2,"S007","Heart",0.56
+"fullwindow","GBRTENW","England & Wales",2.83,3,"S010","Acute respiratory",0.21
+"fullwindow","CAN","Canada",2.03,1,"S002","Neoplasms",0.78
+"fullwindow","CAN","Canada",2.03,2,"S007","Heart",0.48
+"fullwindow","CAN","Canada",2.03,3,"S011","Other respiratory",0.14
+"fullwindow","RUS","Russia",2.01,1,"S015","Perinatal",1.46
+"fullwindow","RUS","Russia",2.01,2,"S010","Acute respiratory",0.35
+"fullwindow","RUS","Russia",2.01,3,"S007","Heart",0.35
+"fullwindow","UKR","Ukraine",-0.17,1,"S015","Perinatal",0.83
+"fullwindow","UKR","Ukraine",-0.17,2,"S010","Acute respiratory",0.16
+"fullwindow","UKR","Ukraine",-0.17,3,"S001","Infectious",0.1
+"2001_2013","EST","Estonia",6.64,1,"S007","Heart",1.73
+"2001_2013","EST","Estonia",6.64,2,"S016","External",1.53
+"2001_2013","EST","Estonia",6.64,3,"S002","Neoplasms",1.29
+"2001_2013","RUS","Russia",5.89,1,"S007","Heart",1.53
+"2001_2013","RUS","Russia",5.89,2,"S016","External",1.29
+"2001_2013","RUS","Russia",5.89,3,"S002","Neoplasms",0.74
+"2001_2013","ROU","Romania",5.13,1,"S007","Heart",1.38
+"2001_2013","ROU","Romania",5.13,2,"S002","Neoplasms",0.78
+"2001_2013","ROU","Romania",5.13,3,"S008","Cerebrovascular",0.72
+"2001_2013","LVA","Latvia",4.44,1,"S007","Heart",1.13
+"2001_2013","LVA","Latvia",4.44,2,"S016","External",1
+"2001_2013","LVA","Latvia",4.44,3,"S002","Neoplasms",0.72
+"2001_2013","UKR","Ukraine",3.73,1,"S007","Heart",1.04
+"2001_2013","UKR","Ukraine",3.73,2,"S016","External",0.68
+"2001_2013","UKR","Ukraine",3.73,3,"S002","Neoplasms",0.46
+"2001_2013","ESP","Spain",3.17,1,"S002","Neoplasms",0.95
+"2001_2013","ESP","Spain",3.17,2,"S007","Heart",0.55
+"2001_2013","ESP","Spain",3.17,3,"S016","External",0.37
+"2001_2013","FRATNP","France",3.07,1,"S002","Neoplasms",0.96
+"2001_2013","FRATNP","France",3.07,2,"S007","Heart",0.5
+"2001_2013","FRATNP","France",3.07,3,"S016","External",0.47
+"2001_2013","CZE","Czech Republic",2.96,1,"S002","Neoplasms",0.83
+"2001_2013","CZE","Czech Republic",2.96,2,"S007","Heart",0.72
+"2001_2013","CZE","Czech Republic",2.96,3,"S016","External",0.35
+"2001_2013","POL","Poland",2.86,1,"S002","Neoplasms",0.7
+"2001_2013","POL","Poland",2.86,2,"S007","Heart",0.68
+"2001_2013","POL","Poland",2.86,3,"S016","External",0.33
+"2001_2013","GBRTENW","England & Wales",2.81,1,"S002","Neoplasms",0.9
+"2001_2013","GBRTENW","England & Wales",2.81,2,"S007","Heart",0.56
+"2001_2013","GBRTENW","England & Wales",2.81,3,"S008","Cerebrovascular",0.2
+"2001_2013","NOR","Norway",2.8,1,"S002","Neoplasms",0.83
+"2001_2013","NOR","Norway",2.8,2,"S007","Heart",0.54
+"2001_2013","NOR","Norway",2.8,3,"S016","External",0.43
+"2001_2013","CAN","Canada",2.47,1,"S002","Neoplasms",0.82
+"2001_2013","CAN","Canada",2.47,2,"S007","Heart",0.51
+"2001_2013","CAN","Canada",2.47,3,"S016","External",0.23
+"2001_2013","LTU","Lithuania",2.42,1,"S016","External",0.6
+"2001_2013","LTU","Lithuania",2.42,2,"S007","Heart",0.56
+"2001_2013","LTU","Lithuania",2.42,3,"S002","Neoplasms",0.35
+"2001_2013","SWE","Sweden",2.09,1,"S002","Neoplasms",0.68
+"2001_2013","SWE","Sweden",2.09,2,"S007","Heart",0.49
+"2001_2013","SWE","Sweden",2.09,3,"S016","External",0.18
+"2001_2013","DEUTNP","Germany",2.09,1,"S002","Neoplasms",0.61
+"2001_2013","DEUTNP","Germany",2.09,2,"S007","Heart",0.5
+"2001_2013","DEUTNP","Germany",2.09,3,"S016","External",0.25
+"2001_2013","USA","United States",1.98,1,"S002","Neoplasms",0.5
+"2001_2013","USA","United States",1.98,2,"S007","Heart",0.48
+"2001_2013","USA","United States",1.98,3,"S016","External",0.21
+"2001_2013","JPN","Japan",1.89,1,"S002","Neoplasms",0.66
+"2001_2013","JPN","Japan",1.89,2,"S016","External",0.27
+"2001_2013","JPN","Japan",1.89,3,"S007","Heart",0.26
+"2001_2013","MDA","Moldova",1.87,1,"S015","Perinatal",0.52
+"2001_2013","MDA","Moldova",1.87,2,"S016","External",0.39
+"2001_2013","MDA","Moldova",1.87,3,"S007","Heart",0.25
