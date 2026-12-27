@@ -2,7 +2,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/YangANU/Ensemble_Mortality_Models">
-    <img src="image/logo.png" alt="Logo" width="400" height="400">
+    <img src="logo.png" alt="Logo" width="400" height="400">
   </a>
 
 <h3 align="center">Shapley-based decomposition of life expectancy changes by cause of death</h3>
