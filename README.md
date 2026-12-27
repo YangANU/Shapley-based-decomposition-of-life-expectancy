@@ -52,5 +52,5 @@ Han Lin Shang - hanlin.shang@mq.edu.au
 Yang Yang - yang.yang10@newcastle.edu.au
 
 <br />
-    <a href="https://github.com/YangANU/Shapley-based-decomposition-of-life-expectancy/R Code"><strong>Explore R code »</strong></a>
+    <a href="https://github.com/YangANU/Shapley-based-decomposition-of-life-expectancy/tree/main/R%20Code"><strong>Explore R code »</strong></a>
 <br />
